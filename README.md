@@ -66,7 +66,7 @@ These insights become more intuitive and actionable when viewed through the dash
 ## 📂 Repository Contents
 - `PowerBI_Dashboard.pbix` — Interactive Power BI dashboard file  
 - `README.md` — Project overview and explanation
-- 
+   
 *(Note: Data files and notebooks are intentionally excluded and available in the linked EDA repository.)*
 
 ---
