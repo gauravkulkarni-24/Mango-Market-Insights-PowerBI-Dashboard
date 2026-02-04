@@ -48,8 +48,7 @@ The goal of this Power BI dashboard is to:
 ## 📈 Key Insights Visualized
 - Higher arrival volumes generally correspond to lower prices  
 - Certain regions show relatively stable pricing patterns  
-- Modal price provides a more reliable indicator than average price  
-- Significant regional price differences highlight supply-chain impact  
+
 
 These insights become more intuitive and actionable when viewed through the dashboard.
 
